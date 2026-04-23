@@ -1,0 +1,5 @@
+Tam,88
+moi dep za,55
+moi,54
+Dat,42
+Tam,40
